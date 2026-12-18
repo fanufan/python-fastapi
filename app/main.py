@@ -47,3 +47,23 @@ def get_products():
             }
         ]
     }
+
+
+@app.get("/api/users")
+def get_users():
+    return {
+        "users": [
+            {
+                "id": 1,
+                "name": "Fanuel",
+                "userId": 11
+            },
+            {
+                 "id": 2,
+                 "name": "Fanuel",
+                "userId": 22
+            }
+        ]
+    }
+
+
